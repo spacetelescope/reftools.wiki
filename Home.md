@@ -3,3 +3,4 @@
 * GitHub
 * PyPI
 * Astroconda
+* Zenodo
